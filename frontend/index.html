@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Parkinson's Detection</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h2>Parkinson's Detection from Drawing</h2>
+  
+  <form id="uploadForm">
+    <label for="userName">User Name:</label>
+    <input type="text" id="userName" placeholder="Enter your name">
+
+    <label for="modelSelect">Choose Model:</label>
+    <select id="modelSelect">
+      <option value="svm">SVM</option>
+      <option value="rf">Random Forest</option>
+    </select>
+
+    <label for="fileInput">Upload Image:</label>
+    <input type="file" id="fileInput" accept="image/*">
+
+    <button type="submit">Predict</button>
+  </form>
+
+  <div id="preview"></div>
+  <div id="result"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
